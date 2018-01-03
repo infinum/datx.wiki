@@ -8,7 +8,7 @@ The models can be defined by extending the [`Model`](Model) class. When extendin
 import {Model} from 'datx';
 
 class Person extends Model {
-  public static type = 'person';
+  static type = 'person';
 }
 ```
 
@@ -18,7 +18,7 @@ Other things that should be defined are props and their default values or [Refer
 import {Model, prop} from 'datx';
 
 class Pet extends Model {
-  public static type = 'pet';
+  static type = 'pet';
 
   @prop name: string;
   @prop.defaultValue(0) age: number;
