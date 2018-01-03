@@ -2,7 +2,9 @@
 
 A MobX data store
 
-The store meant to replace [mobx-collection-store](https://github.com/infinum/mobx-collection-store). Coming soon...
+The store meant to replace [mobx-collection-store](https://github.com/infinum/mobx-collection-store).
+
+**Coming soon...**
 
 ***
 
