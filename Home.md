@@ -45,6 +45,7 @@ The store meant to replace [mobx-collection-store](https://github.com/infinum/mo
 * [x] Support for id updating
 * [x] Destroy collection
 * [x] Reset collection
+* [ ] Model setup without decorators
 
 ### Dev mode
 
