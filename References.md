@@ -29,7 +29,7 @@ The references are defined with the `prop` decorator and can be one of three typ
 
 ```typescript
 class Person extends Model {
-  public static type = 'person';
+  static type = 'person';
 
   @prop.identifier id: number;
   @prop firstName: string;
@@ -38,14 +38,14 @@ class Person extends Model {
 }
 
 class Pet extends Model {
-  public static type = 'pet';
+  static type = 'pet';
 
   @prop name: string;
   @prop.toOne(Person) owner: Person;
 }
 
 class MyCollection extends Collection {
-  public static types = [Person, Pet];
+  static types = [Person, Pet];
 }
 
 const collection = new MyCollection();
@@ -64,7 +64,7 @@ In the previous example, we had a Pet model that had a direct reference to the P
 
 ```javascript
 class Person extends Model {
-  public static type = 'person';
+  static type = 'person';
 
   @prop.identifier id: number;
   @prop firstName: string;
@@ -74,7 +74,7 @@ class Person extends Model {
 }
 
 class MyCollection extends Collection {
-  public static types = [Person, Pet];
+  static types = [Person, Pet];
 }
 
 const collection = new MyCollection();
