@@ -1,4 +1,4 @@
-To install, use `npm` or `yarn`. The lib has a peer dependency of `mobx` 3.0.0 or later.
+To install, use `npm` or `yarn`. The lib has a peer dependency of `mobx` 3.4.1 or later.
 
 ```bash
 npm install datx mobx --save
