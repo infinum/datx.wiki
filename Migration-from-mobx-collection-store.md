@@ -1,6 +1,6 @@
 ## Model definition
 
-### TypeScript or JavaScript with decorators
+### TypeScript
 
 ```diff
 -- import { Collection, Model } from 'mobx-collection-store';
@@ -52,7 +52,7 @@ For `@prop` details check out the [prop documentation](prop).
 
 
 -- class Person extends Model {
-++ setupModel(Model, {
+++ const Person = setupModel(Model, {
 
 --   public static type = 'person';
 ++   type: 'person',
