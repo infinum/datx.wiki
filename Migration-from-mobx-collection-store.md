@@ -85,8 +85,6 @@ Reference ids are not anymore exposed in the format `model.<referenceName>Id`, e
 
 The snapshot has moved to the `meta` property for Model class (`john.meta.snapshot`) or to the `modelToJSON` method for PureModel (`modelToJSON(john)`).
 
-The snapshot 
-
 ### Model class
 
 The Model class is exposing a `meta` property that contains the following:
@@ -95,6 +93,7 @@ The Model class is exposing a `meta` property that contains the following:
 * `type` - model type
 * `collection` - the collection this model belongs to
 * `original` - a reference to the original model if this is a clone
+* `snapshot` - the model snapshot
 * `refs` - a key-value object that contains the id values of all referenced models
 
 ### PureModel class
@@ -104,7 +103,8 @@ The PureModel class doesn't expose anything directly. Instead, you need to use h
 * `id` - `getModelId(model)`
 * `type` - `getModelType(model)`
 * `collection` - `getModelCollection(model)`
-* `original` - getOriginalModel(model)`
+* `original` - `getOriginalModel(model)`
+* `snapshot` - `modelToJSON(model)`
 * `refs` - `getRefId(model, property)`
 
 ## Methods
