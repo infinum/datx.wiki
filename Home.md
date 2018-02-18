@@ -40,6 +40,12 @@ Note: `datx` has a peer dependency to `mobx@^3.5.1`, so don't forget to install 
 ```bash
 npm install --save datx mobx
 ```
+  * [Installation](Installation)
+  * [Defining models](Defining-models)
+  * [References](References)
+  * [Configuring the collection](Configuring-the-collection)
+  * [Using the collection](Using-the-collection)
+  * [Persisting data locally](Persisting-data-locally)
 
 ## Concepts
 
