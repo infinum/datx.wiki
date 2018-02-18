@@ -49,6 +49,35 @@ For `@prop` details check out the [prop documentation](prop).
 
 ## JavaScript without decorators
 
+```diff
+-- import { Collection, Model } from 'mobx-collection-store';
+++ import { Collection, Model, setupModel } from 'datx';
+   import { computed } from 'mobx';
+
+
+-- class Person extends Model {
+++ setupModel(Model, {
+
+--   public static type = 'person';
+++   type: 'person',
+
+--   public static refs = {
+++   references: {
+       spouse: 'person',
+       pets: {model: 'pet', property: 'owner'}
+--   };
+++   },
+
+--   public static defaults = {
+++   fields: {
+       firstName: undefined, // Required to make the props observable
+       lastName: undefined, // Required to make the props observable
+       age: 0
+--   };
+++   }
+   }
+```
+
 ### Model definition
 
 ### Properties
