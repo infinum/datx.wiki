@@ -76,9 +76,16 @@ For `@prop` details check out the [prop documentation](prop).
 
 ## Properties
 
-### Removed properties:
+### Removed properties
 
+#### Reference id
 Reference ids are not anymore exposed in the format `model.<referenceName>Id`, e.g. `john.spouseId`. Instead, they are exposed in the `meta` property for Model (e.g. `john.meta.ref.spouse`) or with `getRefId` method for PureModel (e.g. `getRefId(john, 'spouse')`).
+
+#### Snapshot
+
+The snapshot has moved to the `meta` property for Model class (`john.meta.snapshot`) or to the `modelToJSON` method for PureModel (`modelToJSON(john)`).
+
+The snapshot 
 
 ### Model class
 
