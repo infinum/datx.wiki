@@ -9,14 +9,25 @@
 
    class Person extends Model {
      public static type = 'person';
---   public static refs = {spouse: 'person', pets: {model: 'pet', property: 'owner'}};
---   public static defaults = {firstName: undefined, lastName: undefined}; // Required to make the props observable
+--   public static refs = {
+--     spouse: 'person',
+--     pets: {model: 'pet', property: 'owner'}
+--   };
+
+--   public static defaults = {
+--     firstName: undefined, // Required to make the props observable
+--     lastName: undefined, // Required to make the props observable
+--     age: 0
+--   };
 
 ++   @prop
      public firstName: string;
 
 ++   @prop
      public lastName: string;
+
+++   @prop.defaultValue(0)
+     public age: number;
 
 ++   @prop.toOne(Person)
      public spouse: Person;
