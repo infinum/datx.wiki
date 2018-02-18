@@ -1,6 +1,6 @@
-## TypeScript or JavaScript with decorators
+## Model definition
 
-### Model definition
+### TypeScript or JavaScript with decorators
 
 ```diff
 -- import { Collection, Model } from 'mobx-collection-store';
@@ -43,11 +43,7 @@
 
 For `@prop` details check out the [prop documentation](prop).
 
-### Properties
-
-### Methods
-
-## JavaScript without decorators
+### JavaScript without decorators
 
 ```diff
 -- import { Collection, Model } from 'mobx-collection-store';
@@ -78,8 +74,26 @@ For `@prop` details check out the [prop documentation](prop).
    }
 ```
 
-### Model definition
+## Properties
 
-### Properties
+### Model class
 
-### Methods
+The Model class is exposing a `meta` property that contains the following:
+
+* `id` - model id
+* `type` - model type
+* `collection` - the collection this model belongs to
+* `original` - a reference to the original model if this is a clone
+* `refs` - a key-value object that contains the id values of all referenced models
+
+### PureModel class
+
+The PureModel class doesn't expose anything directly. Instead, you need to use helper methods:
+
+* `id` - `getModelId(model)`
+* `type` - `getModelType(model)`
+* `collection` - `getModelCollection(model)`
+* `original` - getOriginalModel(model)`
+* `refs` - `getRefId(model, property)`
+
+## Methods
