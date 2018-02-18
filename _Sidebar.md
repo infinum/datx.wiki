@@ -14,3 +14,6 @@
   * [Collection](Collection)
   * [Model](Model)
   * [TypeScript interfaces](Interfaces)
+* Migration guide
+  * [From mobx-collection-store](Migration-from-mobx-collection-store)
+  * [From mobx-jsonapi-store](Migration-from-mobx-jsonapi-store)
