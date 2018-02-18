@@ -62,7 +62,13 @@ Want to make your own mixin? Check out [the guide](Building-your-own-mixin).
 
 ## API reference
 
-**todo**
+  * [Collection](Collection)
+  * [Model](Model)
+  * [prop](prop)
+  * [PureModel](PureModel)
+  * [Model utils](Model-utils)
+  * [Lib utils](Lib-utils)
+  * [TypeScript interfaces](Interfaces)
 
 ***
 
