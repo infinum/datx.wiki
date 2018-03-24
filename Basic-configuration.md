@@ -1,4 +1,4 @@
-To apply the mixin to your models and collections, use the `jsonapi` method:
+To apply the mixin to your models and collections, use the `jsonapi` method. Everything from the [`datx` defining models guide](Defining-models) also applies.
 
 ```typescript
 import {Collection, Model} from 'datx';
