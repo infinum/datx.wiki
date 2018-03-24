@@ -20,8 +20,13 @@
   * [Lib utils](Lib-utils)
   * [TypeScript interfaces](Interfaces)
 * [JSON API](Mixin-JSONAPI)
+  * [Basic configuration](Basic-configuration)
   * [Network configuration](Network-configuration)
   * [Network usage](Network-usage)
+  * [Model](JSONAPI-Model)
+  * [Collection](JSONAPI-Collection)
+  * [Response](JSONAPI-Response)
+  * [Config](JSONAPI-Config)
   * [Spec compliance](Spec-compliance)
 * Migration guide
   * [From mobx-collection-store](Migration-from-mobx-collection-store)
