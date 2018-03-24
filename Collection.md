@@ -1,0 +1,75 @@
+# constructor
+```typescript
+constructor(data?: Array<object>);
+```
+The collection constructor can receive an previously serialised collection store
+
+# length
+The `length` property contains a total number of models in the collection instance.
+
+# snapshot
+A current plain JS value of the collection. The value is always immutable - a new instance is created on every change. The property is a computed property, so it can be observed using MobX.
+
+# static types
+The static `types` property should be an array of all custom model classes. More info in the "[Configuring the collection](Configuring-the-collection)" guide.
+
+# insert
+```typescript
+public insert(data: Array<object>): Array<IModel>
+```
+
+Function used to insert serialised data to the store. The data should be serialised using either the `snapshot` property or the `toJS` function on either a model or collection. The return value is an array of inserted models.
+
+**Important:** [`add`](Collection#add) should be used for adding new or existing models to the collection.
+
+# add
+```typescript
+add<T>(model: Array<IModel>): Array<T>
+add<T>(model: IModel): T
+add<T>(model: Array<any>, type?: IType | typeof Model): Array<T>
+add<T>(model: object, type?: IType | typeof Model): T
+```
+
+The `add` method can receive an model instance (or an array of instances) or a plain JS object (or an array of them) and the model type. More details in the "[Using the collection](Using-the-collection#adding-models)" guide.
+
+# find
+```typescript
+find<T>(type: IType, id?: string | number | typeof Model): T
+```
+
+The `find` method will return the exact model (if the `id` parameter is provided), or the first model that was found (if the `id` parameter is not provided). If no models match, the value `null` will be returned.
+
+# findAll
+```typescript
+findAll<T>(type: IType | typeof Model): Array<T>
+```
+
+The `findAll` method will return all models of the given type.
+
+# remove
+```typescript
+remove<T>(type: IType | typeof Model, id?: string | number): void
+```
+
+The `remove` method will remove the exact model (if the `id` parameter is provided), or the first model that was found (if the `id` parameter is not provided) from the store.
+
+# removeAll
+```typescript
+removeAll<T>(type: IType | typeof Model): void
+```
+
+The `removeAll` method will remode all models of the given type from the collection, and it will return the list of removed model instances.
+
+# reset
+```typescript
+reset(): void
+```
+
+The `reset` method will remove all models from the collection.
+
+# toJSON
+```typescript
+toJSON(): Array<IDictionary>
+```
+
+The `toJSON` method will return the serialised version of the collection. Since this is a plain JS object (actually, an array of objects), it can be transformed to a string and sent trough network or saved to localStorage and be reinitialised later.
