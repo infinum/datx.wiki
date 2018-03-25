@@ -1,5 +1,7 @@
 ## Model definition
 
+This is a complete migration guide. If you want to move to `datx` as fast and possible and then refactor later, check out [`CompatCollection`](CompatCollection) and [`CompatModel`](CompatModel).
+
 ### TypeScript
 
 ```diff
