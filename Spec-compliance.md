@@ -6,13 +6,13 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
 * The lib is already setting the required headers, but you can also [extend/override them if needed](JSONAPI-Config#defaultfetchoptions)
 
 ## [Server Responsibilities](http://jsonapi.org/format/#content-negotiation-servers)
-* If the server returns any HTTP status 400 or greater (including 406 and 415 mentioned in the spec), the request promise will reject with a [`Response`](Mixin-JSONAPI#response) object that has its `error` property set (message & HTTP status)
+* If the server returns any HTTP status 400 or greater (including 406 and 415 mentioned in the spec), the request promise will reject with a [`Response`](JSONAPI-Response) object that has its `error` property set (message & HTTP status)
 
 # [Document Structure](http://jsonapi.org/format/#document-structure)
 
 ## [Top Level](http://jsonapi.org/format/#document-top-level)
 * The lib supports `data`, `errors`, `meta`, `links`, `included`, and `jsonapi` properties:
-  * `data`, `error` and `jsonapi` are exsposed in the [`Response`](Mixin-JSONAPI#response) object
+  * `data`, `error` and `jsonapi` are exsposed in the [`Response`](JSONAPI-Response) object
   * `included` is consumed by the [`sync`](Mixin-JSONAPI#sync) method
   * `meta` and `links` values are available on the model with [`getModelMeta`](Mixin-JSONAPI#getmodelmeta), [`getModelLinks`](Mixin-JSONAPI#getmodellinks), [`fetchModelLink`](Mixin-JSONAPI#fetchmodellink), [`getModelRefLinks`](Mixin-JSONAPI#getmodelreflinks), [`fetchModelRefLink`](Mixin-JSONAPI#fetchmodelreflink) and [`getModelRefMeta`](Mixin-JSONAPI#getmodelrefmeta).
 
@@ -40,17 +40,17 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
 * The `included` resources are treated as regular records, just like the `data` resources, with same features and limitations
 
 ## [Meta Information](http://jsonapi.org/format/#document-meta)
-* The `meta` property will be available directly on the [`Response`](Mixin-JSONAPI#response) object
+* The `meta` property will be available directly on the [`Response`](JSONAPI-Response) object
 
 ## [Links](http://jsonapi.org/format/#document-links)
-* The `links` property is supported, and exposes all links directly on the [`Response`](Mixin-JSONAPI#response) object
-* They are also available in raw form as a `links` property on the [`Response`](Mixin-JSONAPI#response) object
-* `response[linkName]` is a Promise that will resolve to a [`Response`](Mixin-JSONAPI#response) with either the `data` or `error` property set
+* The `links` property is supported, and exposes all links directly on the [`Response`](JSONAPI-Response) object
+* They are also available in raw form as a `links` property on the [`Response`](JSONAPI-Response) object
+* `response[linkName]` is a Promise that will resolve to a [`Response`](JSONAPI-Response) with either the `data` or `error` property set
   * The link is lazily evaluated, so the request won't be made until you access the property
   * The link can be a string with an URL
 
 ## [JSON API Object](http://jsonapi.org/format/#document-jsonapi-object)
-* The `jsonapi` property is available on the [`Response`](Mixin-JSONAPI#response) object instance
+* The `jsonapi` property is available on the [`Response`](JSONAPI-Response) object instance
 
 ## [Member Names](http://jsonapi.org/format/#document-member-names)
 * All member names are treated as strings, therefore adhere to the specification
@@ -77,8 +77,8 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
 
 ## [Pagination](http://jsonapi.org/format/#fetching-pagination)
 * The lib supports top-level links
-* The lib allows access to raw links in the `links` property of the [`Response`](Mixin-JSONAPI#response) object instance
-* The lib allows pagination with links, e.g. `response.next` will return a Promise that will resolve to a [`Response`](Mixin-JSONAPI#response) object with either the `data` or `error` property set
+* The lib allows access to raw links in the `links` property of the [`Response`](JSONAPI-Response) object instance
+* The lib allows pagination with links, e.g. `response.next` will return a Promise that will resolve to a [`Response`](JSONAPI-Response) object with either the `data` or `error` property set
   * The link is lazily evaluated, so the request won't be made until you access the property
 
 ## [Filtering](http://jsonapi.org/format/#fetching-filtering)
@@ -111,4 +111,4 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
 * The lib will process all HTTP status 400+ as errors
 
 ## [Error Objects](http://jsonapi.org/format/#error-objects)
-* The error objects will be available in the [`Response`](Mixin-JSONAPI#response) object under the `error` property (without any modification)
+* The error objects will be available in the [`Response`](JSONAPI-Response) object under the `error` property (without any modification)
