@@ -3,7 +3,7 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
 # [Content Negotiation](http://jsonapi.org/format/#content-negotiation)
 
 ## [Client Responsibilities](http://jsonapi.org/format/#content-negotiation-clients)
-* The lib is already setting the required headers, but you can also [extend/override them if needed](Mixin-JSONAPI#defaultheaders)
+* The lib is already setting the required headers, but you can also [extend/override them if needed](JSONAPI-Config#defaultfetchoptions)
 
 ## [Server Responsibilities](http://jsonapi.org/format/#content-negotiation-servers)
 * If the server returns any HTTP status 400 or greater (including 406 and 415 mentioned in the spec), the request promise will reject with a [`Response`](Mixin-JSONAPI#response) object that has its `error` property set (message & HTTP status)
