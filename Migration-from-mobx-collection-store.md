@@ -1,8 +1,8 @@
-## Model definition
+# Model definition
 
 This is a complete migration guide. If you want to move to `datx` as fast and possible and refactor later, check out [`CompatCollection`](CompatCollection) and [`CompatModel`](CompatModel).
 
-### TypeScript
+## TypeScript
 
 ```diff
 -- import { Collection, Model } from 'mobx-collection-store';
@@ -45,7 +45,7 @@ This is a complete migration guide. If you want to move to `datx` as fast and po
 
 For `@prop` details check out the [prop documentation](prop).
 
-### JavaScript without decorators
+## JavaScript without decorators
 
 ```diff
 -- import { Collection, Model } from 'mobx-collection-store';
@@ -76,6 +76,10 @@ For `@prop` details check out the [prop documentation](prop).
    }
 ```
 
+# Collection changes
+
+To migrate your collections, you should move to either [`Collection`](Collection) (ideally) or [`CompatCollection`](CompatCollection):
+
 ## Collection
 
 * `insert` can receive only an array, not a single object
@@ -88,7 +92,11 @@ For `@prop` details check out the [prop documentation](prop).
 * `insert` can receive only an array, not a single object
 * Removed `patchListen` and `applyPatch`
 
-## CompatModel class
+# Model changes
+
+To migrate your models, you should move to either [`Model`](Model)/[`PureModel`](PureModel) (ideally) or [`CompatModel`](CompatModel):
+
+## CompatModel
 
 The CompatModel class was created to take advantage of most `datx` features, but keeping the configuration almost the same as before:
 
@@ -103,7 +111,7 @@ The CompatModel class was created to take advantage of most `datx` features, but
 * Reference ids - Instead of `model[refName + 'Id']` use `getRefId(refName)`
 * `__collection` (undocumented) - Stays the same, but shouldn't use it anyway...
 
-## Model class
+## Model
 
 The Model class is exposing some methods equivalent to the old Model methods:
 
@@ -118,7 +126,7 @@ The Model class is exposing some methods equivalent to the old Model methods:
 * Reference ids - Instead of `model[refName + 'Id']` use `model.meta.refs[refName]`
 * `__collection` (undocumented) - Use `model.meta.collection`
 
-## PureModel class
+## PureModel
 
 The PureModel class doesn't expose anything directly. Instead, you need to use [helper methods](Model-utils):
 
