@@ -11,7 +11,7 @@
   * [withActions](withActions)
   * [JSON API](Mixin-JSONAPI)
   * [Building your own](Building-your-own-mixin)
-* [API reference](API-reference)
+* API reference
   * [Collection](Collection)
   * [Model](Model)
   * [prop](prop)
