@@ -2,6 +2,8 @@
 
 ***
 
+# TypeScript (or JavaScript with decorators)
+
 The models can be defined by extending the [`Model`](Model) class. When extending the [`Model`](Model) class, the minimal thing you should do is to define a unique [`type`](Model#static-type) (can be either a number or a string):
 
 ```typescript
@@ -27,3 +29,5 @@ class Pet extends Model {
 ```
 
 In order to ensure some properties are always observables, you should define them with the `prop` decorator.
+
+# JavaScript without decorators
