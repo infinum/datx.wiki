@@ -1,11 +1,11 @@
 The `Model` is a combination of the [`PureModel`](PureModel) and the [`withMeta`](withMeta) and [`withActions`](withActions) mixins:
 
 [`PureModel`](PureModel) features:
-* `static type: [IType](Interfaces#itype)` - The model type
-* `static autoIdValue: [IIdentifier](Interfaces#iidentifier)` - The starting id if auto ID is enabled (default is `0`)
+* `static type: IType` - The model type
+* `static autoIdValue: IIdentifier` - The starting id if auto ID is enabled (default is `0`)
 * `static enableAutoId: boolean` - Should the auto ID be generated if no ID is provided (default is `true`)
-* `static getAutoId(): [IIdentifier](Interfaces#iidentifier)` - Returns the next auto ID. Default behaviour is to decrease the `autoIdValue` by one each time (first model has id `-1`, the second one `-2`, etc.)
-* `static toJSON(): [IType](Interfaces#itype)` - Returns the model type - used for serialisation of the model
+* `static getAutoId(): IIdentifier` - Returns the next auto ID. Default behaviour is to decrease the `autoIdValue` by one each time (first model has id `-1`, the second one `-2`, etc.)
+* `static toJSON(): IType` - Returns the model type - used for serialisation of the model
 * `static preprocess(data: object): object` - Function used to preprocess the data before the model is initialised. By default it doesn't do anything.
 * `constructor(rawData: IRawModel = {}, collection?: Collection)` - Constructor of the model. The first argument is a raw model or an object with the data that should be added to the new model. The second (optional) argument is a collection instance if the model should be added to it. 
 
