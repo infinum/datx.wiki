@@ -4,8 +4,8 @@ The idea of [`CompatCollection`](CompatCollection) and `CompatModel` is to make 
 
 `CompatModel` enhances the [`PureModel`](PureModel) with the following properties and methods:
 
-* `refs` - Dictionary of the references. The reference type will always be `TO_ONE_OR_MANY`. Equivalent to [`prop.toOneOrMany`](prop#proptooneormany).
-* `defaults` - Dictionary of default property values. Used also to set observable properties. Equivalent to [`prop`](prop#prop) or [`prop.defaultValue`](prop#propdefaultvalue).
+* `static refs` - Dictionary of the references. The reference type will always be `TO_ONE_OR_MANY`. Equivalent to [`prop.toOneOrMany`](prop#proptooneormany).
+* `static defaults` - Dictionary of default property values. Used also to set observable properties. Equivalent to [`prop`](prop#prop) or [`prop.defaultValue`](prop#propdefaultvalue).
 * `getRecordId` - Returns the model ID. Equivalent to [`getModelId`](Model-utils#getmodelid).
 * `getRecordType` - Returns the model type. Equivalent to [`getModelType`](Model-utils#getmodeltype).
 * `assign` - Assign a value to a property. Equivalent to [`assignModel`](Model-utils#assignmodel).
