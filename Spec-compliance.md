@@ -67,13 +67,13 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
 * Fetch relationship-level `links` with [`fetchModelRefLink`](JSONAPI-Utils#fetchmodelreflink)
 
 ## [Inclusion of Related Resources](http://jsonapi.org/format/#fetching-includes)
-* Supported by providing a `include` property in the request options ([`IRequestOptions`](Mixin-JSONAPI#irequestoptions))
+* Supported by providing a `include` property in the request options ([`IRequestOptions`](JSONAPI-Interfaces#irequestoptions))
 
 ## [Sparse Fieldsets](http://jsonapi.org/format/#fetching-sparse-fieldsets)
-* Supported by providing a `fields` property in the request options ([`IRequestOptions`](Mixin-JSONAPI#irequestoptions))
+* Supported by providing a `fields` property in the request options ([`IRequestOptions`](JSONAPI-Interfaces#irequestoptions))
 
 ## [Sorting](http://jsonapi.org/format/#fetching-sorting)
-* Supported by providing a `sort` property in the request options ([`IRequestOptions`](Mixin-JSONAPI#irequestoptions))
+* Supported by providing a `sort` property in the request options ([`IRequestOptions`](JSONAPI-Interfaces#irequestoptions))
 
 ## [Pagination](http://jsonapi.org/format/#fetching-pagination)
 * The lib supports top-level links
@@ -82,7 +82,7 @@ Based on the official v1.0 [specification](http://jsonapi.org/format/), all the 
   * The link is lazily evaluated, so the request won't be made until you access the property
 
 ## [Filtering](http://jsonapi.org/format/#fetching-filtering)
-* Supported by providing a `filter` property in the request options ([`IRequestOptions`](Mixin-JSONAPI#irequestoptions))
+* Supported by providing a `filter` property in the request options ([`IRequestOptions`](JSONAPI-Interfaces#irequestoptions))
 
 # [Creating, Updating and Deleting Resources](http://jsonapi.org/format/#crud)
 
