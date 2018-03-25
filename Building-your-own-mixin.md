@@ -74,3 +74,102 @@ import myAswesomeMixin from 'my-awesome-mixin';
 
 class Person extends myAswesomeMixin(Model) { /* ... */ }
 ```
+
+# datx helpers
+
+## isCollection
+
+```typescript
+isCollection(obj: typeof PureCollection): true;
+isCollection(obj: any): false;
+```
+
+Check if the given value is an instance of the datx collection.
+
+## isModel
+
+```typescript
+isModel(obj: typeof PureModel): true;
+isModel(obj: any): false;
+```
+
+Check if the given value is an instance of the datx model.
+
+## getModelMetaKey
+
+```typescript
+getModelMetaKey(model: PureModel, key: string): any;
+```
+
+Get a meta data of the model.
+
+## setModelMetaKey
+
+```typescript
+setModelMetaKey(model: PureModel, key: string, value: any): any;
+```
+
+Set a meta data of the model.
+
+**Note:** If you need to save any data about a model, please prefix your keys in order to avoid collisions with other mixins.
+
+# datx-utils
+
+The `datx-utils` plugin contains some helper methods that could be useful for mixin development:
+
+## mapItems
+
+```typescript
+mapItems<T, U>(data: Array<T>, fn: (item: T) => U): Array<U>;
+mapItems<T, U>(data: T, fn: (item: T) => U): U|null;
+```
+
+Iterates trough an array or a single item and call the given function for every item.
+
+## flatten
+
+```typescript
+flatten<T>(data: Array<Array<T>>): Array<T>;
+```
+
+Flatted a 2-dimensional array into a 1-dimensional array.
+
+## uniq
+
+```typescript
+uniq<T>(data: Array<T>): Array<T>;
+```
+
+Get only unique items in an array.
+
+## error
+
+```typescript
+error(...args): void;
+```
+
+Log an error to the console.
+
+## warn
+
+```typescript
+warn(...args): void;
+```
+
+Log a warning to the console, but not in production mode.
+
+## deprecated
+
+```typescript
+deprecated(...args): void;
+```
+
+Log a deprecation warning to the console, but not in production mode.
+
+## info
+
+```typescript
+info(...args): void;
+```
+
+Log an info message to the console, but not in production mode.
