@@ -1,4 +1,4 @@
-The idea of `CompatCollection` and [`CompatModel`] is to make migration from `mobx-collection-store` and `mobx-jsonapi-store` simpler.
+The idea of `CompatCollection` and [`CompatModel`](CompatModel) is to make migration from `mobx-collection-store` and `mobx-jsonapi-store` simpler.
 
 **Note:** They should be used for migration only, and once you switch to `datx`, you should refactor your collections and models to use [`Model`](Model) or [`PureModel`](PureModel).
 
