@@ -60,10 +60,48 @@ getModelRefMeta(model: PureModel): IDictionary<any>;
 Get metadata defined on a model relationship.
 
 ## modelToJsonApi
+
+```typescript
+modelToJsonApi(model: IJsonapiModel): IRecord;
+```
+
+Serialise the model into the JSON API format.
+
 ## saveModel
+
+```typescript
+saveModel(model: IJsonapiModel, options?: IRequestOptions): Promise<IJsonapiModel>;
+```
+
+Save the model to the server. Depending on the model state it will either be created or updated on the server.
+
 ## saveRelationship
+
+```typescript
+saveRelationship<T extends IJsonapiModel>(
+  model: T,
+  ref: string,
+  options?: IRequestOptions,
+): Promise<T>;
+```
+
+Save the model relationship on the server.
+
 
 # Cache utils
 
 ## clearAllCache
+
+```typescript
+clearAllCache();
+```
+
+Clear the complete network cache.
+
 ## clearCacheByType
+
+```typescript
+clearCacheByType(type: IType);
+```
+
+Clear the network cache for the given model type.
