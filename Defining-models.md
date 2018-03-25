@@ -31,3 +31,32 @@ class Pet extends Model {
 In order to ensure some properties are always observables, you should define them with the `prop` decorator.
 
 # JavaScript without decorators
+
+The models can be defined by extending the [`Model`](Model) class. When extending the [`Model`](Model) class, the minimal thing you should do is to define a unique [`type`](Model#static-type) (can be either a number or a string):
+
+```javascript
+import {Model} from 'datx';
+
+class Person extends Model {
+  static type = 'person';
+}
+```
+
+Other things that should be defined are props and their default values or [References](References):
+
+```javascript
+import {Model, setupModel} from 'datx';
+
+setupModel(Model, {
+  type: 'pet',
+  references: {
+    owner: Person,
+  },
+  fields: {
+    name: undefined,
+    age: 0,
+  },
+});
+```
+
+In order to ensure some properties are always observables, you should define them in the `fields` object.
