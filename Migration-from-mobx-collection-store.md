@@ -83,6 +83,26 @@ For `@prop` details check out the [prop documentation](prop).
 * Removed `patchListen` and `applyPatch`
 * Removed type getters - use `fetchAll` instead
 
+## CompatCollection
+
+* `insert` can receive only an array, not a single object
+* Removed `patchListen` and `applyPatch`
+
+## CompatModel class
+
+The CompatModel class was created to take advantage of most `datx` features, but keeping the configuration almost the same as before:
+
+* `assign` - Stays the same
+* `assignRef` - Stays the same
+* `snapshot` - Stays the same
+* `toJS` - Stays the same
+* `patchListen` - Removed
+* `applyPatch` - Removed
+* `getRecordId` - Stays the same
+* `getRecordType` - Stays the same
+* Reference ids - Instead of `model[refName + 'Id']` use `getRefId(refName)`
+* `__collection` (undocumented) - Stays the same, but shouldn't use it anyway...
+
 ## Model class
 
 The Model class is exposing some methods equivalent to the old Model methods:
