@@ -4,7 +4,12 @@ If you're using the JSON API specification for your API, you can install `datx-j
 npm install --save datx datx-jsonapi mobx
 ```
 
-**Note:** The default configuration assumes all users have browsers with the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) available. Since this is mostly not the case, you should [polyfill it](Network-configuration);
+# Polyfilling
+
+The lib makes use of the following features that are not yet available everywhere. Based on your browser support, you might want to polyfill them:
+
+* [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
+* [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 
 # Documentation
 
