@@ -12,7 +12,7 @@ Should the `GET` network calls be cached (default is `true` for browser and `fal
 static defaultModel: typeof PureModel
 ```
 
-A default model that will be used if no model is defined for a certain model type received from the server (default is `GenericModel` which is a combination of [JSON API Model](JSONAPI-Model) and [`Model`](Model)).
+A default model that will be used if no model is defined for a certain model type received from the server (default is `GenericModel` which is a combination of [JSON API Model](JSONAPI-Model) and [`PureModel`](PureModel)).
 
 # sync
 ```typescript
