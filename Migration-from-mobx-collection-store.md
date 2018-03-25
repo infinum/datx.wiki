@@ -82,6 +82,7 @@ To migrate your collections, you should move to either [`Collection`](Collection
 
 ## Collection
 
+Changed:
 * `insert` can receive only an array, not a single object
 * `toJS` was renamed to `toJSON`
 * [Removed](https://github.com/infinum/datx/issues/8) `patchListen` and `applyPatch`
@@ -89,25 +90,30 @@ To migrate your collections, you should move to either [`Collection`](Collection
 
 ## CompatCollection
 
+Changed:
 * `insert` can receive only an array, not a single object
 * [Removed](https://github.com/infinum/datx/issues/8) `patchListen` and `applyPatch`
 
 # Model changes
 
+Changed:
 To migrate your models, you should move to either [`Model`](Model)/[`PureModel`](PureModel) (ideally) or [`CompatModel`](CompatModel):
 
 ## CompatModel
 
 The CompatModel class was created to take advantage of most `datx` features, but keeping the configuration almost the same as before:
 
+Same:
 * `assign` - Stays the same
 * `assignRef` - Stays the same
 * `snapshot` - Stays the same
 * `toJS` - Stays the same
-* `patchListen` - [Removed](https://github.com/infinum/datx/issues/8)
-* `applyPatch` - [Removed](https://github.com/infinum/datx/issues/8)
 * `getRecordId` - Stays the same
 * `getRecordType` - Stays the same
+
+Changed:
+* `patchListen` - [Removed](https://github.com/infinum/datx/issues/8)
+* `applyPatch` - [Removed](https://github.com/infinum/datx/issues/8)
 * Reference ids - Instead of `model[refName + 'Id']` use `getRefId(refName)`
 * `__collection` (undocumented) - Stays the same, but shouldn't use it anyway...
 
@@ -115,8 +121,11 @@ The CompatModel class was created to take advantage of most `datx` features, but
 
 The Model class is exposing some methods equivalent to the old Model methods:
 
+Same:
 * `assign` - Stays the same
 * `assignRef` - Stays the same
+
+Changed:
 * `snapshot` - Use `model.meta.snapshot`
 * `toJS` - Renamed to `toJSON` or use `model.meta.snapshot`
 * `patchListen` - [Removed](https://github.com/infinum/datx/issues/8)
@@ -130,6 +139,7 @@ The Model class is exposing some methods equivalent to the old Model methods:
 
 The PureModel class doesn't expose anything directly. Instead, you need to use [helper methods](Model-utils):
 
+Changed:
 * `assign` - Use `assignModel(model, key, value)`
 * `assignRef` - Use `updateModel(model, data)`
 * `snapshot` - Use `modelToJSON(model)`
