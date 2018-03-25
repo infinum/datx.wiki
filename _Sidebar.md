@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Getting started](Getting-started)
+* Getting started
   * [Installation](Installation)
   * [Defining models](Defining-models)
   * [References](References)
