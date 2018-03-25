@@ -98,6 +98,12 @@ import {initModelRef, ReferenceType} from 'datx';
 initModelRef(bob, 'siblings', {model: Person, type: ReferenceType.TO_MANY}, [john]);
 ```
 
+The `ReferenceType` enum has three possible values:
+
+* `TO_ONE` - Reference a single model
+* `TO_MANY` - Reference an array of models
+* `TO_ONE_OR_MANY` - Reference any number of models (the reference can be a model or an array of models). This reference type is also used for indirect references.
+
 # Limitations
 There are currently four limitations:
 1. A reference can only be to a single model type, e.g. a `pet` reference can refer to a `pet` model, but can't refer to the `cat` and `dog` models at the same time.
