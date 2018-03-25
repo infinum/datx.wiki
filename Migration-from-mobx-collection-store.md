@@ -76,37 +76,39 @@ For `@prop` details check out the [prop documentation](prop).
    }
 ```
 
-## Properties
+## Collection
 
-### Removed properties
+* `insert` can receive only an array, not a single object
+* `toJS` was renamed to `toJSON`
+* Removed `patchListen` and `applyPatch`
+* Removed type getters - use `fetchAll` instead
 
-#### Reference id
-Reference ids are not anymore exposed in the format `model.<referenceName>Id`, e.g. `john.spouseId`. Instead, they are exposed in the `meta` property for Model (e.g. `john.meta.ref.spouse`) or with `getRefId` method for PureModel (e.g. `getRefId(john, 'spouse')`).
+## Model class
 
-#### Snapshot
+The Model class is exposing some methods equivalent to the old Model methods:
 
-The snapshot has moved to the `meta` property for Model class (`john.meta.snapshot`) or to the `modelToJSON` method for PureModel (`modelToJSON(john)`).
+* `assign` - Stays the same
+* `assignRef` - Stays the same
+* `snapshot` - Use `model.meta.snapshot`
+* `toJS` - Renamed to `toJSON` or use `model.meta.snapshot`
+* `patchListen` - Removed
+* `applyPatch` - Removed
+* `getRecordId` - Use `model.meta.id`
+* `getRecordType` - Use `model.meta.type`
+* Reference ids - Instead of `model[refName + 'Id']` use `model.meta.refs[refName]`
+* `__collection` (undocumented) - Use `model.meta.collection`
 
-### Model class
+## PureModel class
 
-The Model class is exposing a `meta` property that contains the following:
+The PureModel class doesn't expose anything directly. Instead, you need to use [helper methods](Model-utils):
 
-* `id` - model id
-* `type` - model type
-* `collection` - the collection this model belongs to
-* `original` - a reference to the original model if this is a clone
-* `snapshot` - the model snapshot
-* `refs` - a key-value object that contains the id values of all referenced models
-
-### PureModel class
-
-The PureModel class doesn't expose anything directly. Instead, you need to use helper methods:
-
-* `id` - `getModelId(model)`
-* `type` - `getModelType(model)`
-* `collection` - `getModelCollection(model)`
-* `original` - `getOriginalModel(model)`
-* `snapshot` - `modelToJSON(model)`
-* `refs` - `getRefId(model, property)`
-
-## Methods
+* `assign` - Use `assignModel(model, key, value)`
+* `assignRef` - Use `updateModel(model, data)`
+* `snapshot` - Use `modelToJSON(model)`
+* `toJS` - Use `modelToJSON(model)`
+* `patchListen` - Removed
+* `applyPatch` - Removed
+* `getRecordId` - Use `getModelId(model)`
+* `getRecordType` - Use `getModelType(model)`
+* Reference ids - Instead of `model[refName + 'Id']` use `getRefId(refName)`
+* `__collection` (undocumented) - Use `getModelCollection(model)`
