@@ -31,5 +31,7 @@
   * [Utils](JSONAPI-Utils)
   * [TypeScript Interfaces](JSONAPI-Interfaces)
 * Migration guide
+  * [CompatCollection](CompatCollection)
+  * [CompatModel](CompatModel)
   * [From mobx-collection-store](Migration-from-mobx-collection-store)
   * [From mobx-jsonapi-store](Migration-from-mobx-jsonapi-store)
