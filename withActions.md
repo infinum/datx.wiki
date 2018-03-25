@@ -7,5 +7,5 @@ The mixin exposes the following methods:
 * `clone()` - Make a clone of the object
 * `addReference(key, value, options)` - Add a new reference to the model. Options is an object that requires the following properties:
   * `model` - The referenced model type
-  * `type` - Reference type ([`ReferenceType`](ReferenceType) enum)
+  * `type` - Reference type ([`ReferenceType`](References#dynamic-references) enum)
   * `property` - (Optional) Property name for indirect references
