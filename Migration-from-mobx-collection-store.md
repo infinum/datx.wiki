@@ -84,13 +84,13 @@ To migrate your collections, you should move to either [`Collection`](Collection
 
 * `insert` can receive only an array, not a single object
 * `toJS` was renamed to `toJSON`
-* Removed `patchListen` and `applyPatch`
+* [Removed](https://github.com/infinum/datx/issues/8) `patchListen` and `applyPatch`
 * Removed type getters - use `fetchAll` instead
 
 ## CompatCollection
 
 * `insert` can receive only an array, not a single object
-* Removed `patchListen` and `applyPatch`
+* [Removed](https://github.com/infinum/datx/issues/8) `patchListen` and `applyPatch`
 
 # Model changes
 
@@ -104,8 +104,8 @@ The CompatModel class was created to take advantage of most `datx` features, but
 * `assignRef` - Stays the same
 * `snapshot` - Stays the same
 * `toJS` - Stays the same
-* `patchListen` - Removed
-* `applyPatch` - Removed
+* `patchListen` - [Removed](https://github.com/infinum/datx/issues/8)
+* `applyPatch` - [Removed](https://github.com/infinum/datx/issues/8)
 * `getRecordId` - Stays the same
 * `getRecordType` - Stays the same
 * Reference ids - Instead of `model[refName + 'Id']` use `getRefId(refName)`
@@ -119,8 +119,8 @@ The Model class is exposing some methods equivalent to the old Model methods:
 * `assignRef` - Stays the same
 * `snapshot` - Use `model.meta.snapshot`
 * `toJS` - Renamed to `toJSON` or use `model.meta.snapshot`
-* `patchListen` - Removed
-* `applyPatch` - Removed
+* `patchListen` - [Removed](https://github.com/infinum/datx/issues/8)
+* `applyPatch` - [Removed](https://github.com/infinum/datx/issues/8)
 * `getRecordId` - Use `model.meta.id`
 * `getRecordType` - Use `model.meta.type`
 * Reference ids - Instead of `model[refName + 'Id']` use `model.meta.refs[refName]`
@@ -134,8 +134,8 @@ The PureModel class doesn't expose anything directly. Instead, you need to use [
 * `assignRef` - Use `updateModel(model, data)`
 * `snapshot` - Use `modelToJSON(model)`
 * `toJS` - Use `modelToJSON(model)`
-* `patchListen` - Removed
-* `applyPatch` - Removed
+* `patchListen` - [Removed](https://github.com/infinum/datx/issues/8)
+* `applyPatch` - [Removed](https://github.com/infinum/datx/issues/8)
 * `getRecordId` - Use `getModelId(model)`
 * `getRecordType` - Use `getModelType(model)`
 * Reference ids - Instead of `model[refName + 'Id']` use `getRefId(refName)`
