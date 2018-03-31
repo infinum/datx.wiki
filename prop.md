@@ -48,16 +48,16 @@ Used to define a reference to one model. Note: The value can also be undefined.
 
 # prop.toMany
 ```typescript
-  @prop.toMany(Person)
+  @prop.toMany(Person, 'owner')
   public children: Array<Person>;
 ```
 
-Used to define a reference to multiple models.
+Used to define a reference to multiple models. This decorator is useful because it supports (indirect reference)[References#indirect-references] (the second argument).
 
 # prop.toOneOrMany
 ```typescript
-  @prop.toOneOrMany(Pet, 'owner')
+  @prop.toOneOrMany(Pet)
   public pets?: Pet|Array<Pet>;
 ```
 
-Defines a relationship to a single or multiple models. The value can also be undefined. This decorator is useful because it supports (indirect reference)[]References#indirect-references (the second argument).
+Defines a relationship to a single or multiple models. The value can also be undefined.
