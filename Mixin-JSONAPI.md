@@ -21,6 +21,7 @@ The lib makes use of the following features that are not yet available everywher
   * [Spec compliance](Spec-compliance)
   * [Model](JSONAPI-Model)
   * [Collection](JSONAPI-Collection)
+  * [View](JSONAPI-View)
   * [Response](JSONAPI-Response)
   * [Config](JSONAPI-Config)
   * [Utils](JSONAPI-Utils)
