@@ -27,6 +27,7 @@
   * [Spec compliance](Spec-compliance)
   * [Model](JSONAPI-Model)
   * [Collection](JSONAPI-Collection)
+  * [View](JSONAPI-View)
   * [Response](JSONAPI-Response)
   * [Config](JSONAPI-Config)
   * [Utils](JSONAPI-Utils)
