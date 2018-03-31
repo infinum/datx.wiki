@@ -101,8 +101,8 @@ initModelRef(bob, 'siblings', {model: Person, type: ReferenceType.TO_MANY}, [joh
 The `ReferenceType` enum has three possible values:
 
 * `TO_ONE` - Reference a single model
-* `TO_MANY` - Reference an array of models
-* `TO_ONE_OR_MANY` - Reference any number of models (the reference can be a model or an array of models). This reference type is also used for indirect references.
+* `TO_MANY` - Reference an array of models. This reference type is also used for indirect references.
+* `TO_ONE_OR_MANY` - Reference any number of models (the reference can be a model or an array of models).
 
 # Limitations
 There are currently four limitations:
