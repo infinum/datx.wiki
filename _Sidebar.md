@@ -14,6 +14,7 @@
 * API reference
   * [Collection](Collection)
   * [Model](Model)
+  * [View](View)
   * [prop](prop)
   * [PureModel](PureModel)
   * [Model utils](Model-utils)
