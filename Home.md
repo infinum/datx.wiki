@@ -70,6 +70,7 @@ Want to make your own mixin? Check out [the guide](Building-your-own-mixin).
 
   * [Collection](Collection)
   * [Model](Model)
+  * [View](View)
   * [prop](prop)
   * [PureModel](PureModel)
   * [Model utils](Model-utils)
