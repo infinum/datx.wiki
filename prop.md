@@ -52,7 +52,7 @@ Used to define a reference to one model. Note: The value can also be undefined.
   public children: Array<Person>;
 ```
 
-Used to define a reference to multiple models. This decorator is useful because it supports (indirect reference)[References#indirect-references] (the second argument).
+Used to define a reference to multiple models. This decorator is useful because it supports [indirect reference](References#indirect-references) (the second argument).
 
 # prop.toOneOrMany
 ```typescript
