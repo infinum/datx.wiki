@@ -1,4 +1,4 @@
-**Since mobx-jsonapi-store is relying on mobx-collection-store, you also need to apply the [mobx-jsonapi-store migration](Migration-from-mobx-collection-store).**
+**Since mobx-jsonapi-store is relying on mobx-collection-store, you also need to apply the [mobx-collection-store migration](Migration-from-mobx-collection-store).**
 
 # Model and Collection definition
 
