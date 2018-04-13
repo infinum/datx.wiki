@@ -4,7 +4,7 @@
 
 Model and Collection definition examples use [`Model`](Model) and [`Collection`](Collection), but it would work the same way for [`CompatModel`](CompatModel), [`PureModel`](PureModel), or [`CompatCollection`](CompatCollection).
 
-## TypeScript
+## Code diff
 
 ```diff
 -- import { Store, Record } from 'mobx-jsonapi-store';
@@ -18,22 +18,6 @@ Model and Collection definition examples use [`Model`](Model) and [`Collection`]
 // Model definition
 -- class Person extends Record { /* ... */ }
 ++ class Person extends jsonapi(Model) { /* ... */ }
-```
-
-## JavaScript without decorators
-
-```diff
--- import { Store, Record } from 'mobx-jsonapi-store';
-++ import { Collection, Model } from 'datx';
-++ import { jsonapi } from 'datx-jsonapi';
-
-// Collection definition
--- class AppStore extends Store { /* ... */ }
-++ class AppStore extends jsonapi(Collection) { /* ... */ }
-
-// Model definition
--- class Person extends Record { /* ... */ }
-++ setupModel(jsonapi(Model), { /* ... */ });
 ```
 
 # Store changes
