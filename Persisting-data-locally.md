@@ -1,12 +1,12 @@
 Sometimes, you'll need to persist some data locally.
-Bellow is a basic example using `localStorage`, but the same concept can be applied to any type of persistance:
+Bellow is a basic example using `localStorage`, but the same concept can be applied to any type of persistence:
 
 ```javascript
 import {autorun} from 'mobx';
 import {Collection} from 'datx';
 
 class AppStore extends Collection {
-  constructor(data) {
+  constructor(data = []) {
     super(data);
 
     this.loadData(); // Load before init persist to avoid an unnecessary persisting cycle
@@ -16,7 +16,7 @@ class AppStore extends Collection {
   loadData() {
     const data = localStorage.getItem('data'); // Load data from somewhere
     if (data) {
-      this.insert(JSON.parse(data)); // Use insert to add it to the store
+      this.insert(JSON.parse(data).models); // Use insert to add it to the store
     }
   }
 
