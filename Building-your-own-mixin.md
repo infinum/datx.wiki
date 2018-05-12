@@ -40,7 +40,7 @@ export function myAswesomeMixin<T extends PureModel>(Base: IModelConstructor<T>)
   const BaseClass = Base as typeof PureModel;
 
   if (!isModel(Base)) {
-    throw error('Needs to be a model');
+    throw new Error('Needs to be a model');
   }
 
   class MyDecoratedModel extends BaseClass implements IModelWithMixin<T> {
