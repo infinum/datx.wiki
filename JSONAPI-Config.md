@@ -69,7 +69,7 @@ Depending on your `baseFetch` implementation, you might not need the `baseUrl`, 
 
 # transformRequest
 ```typescript
-transformRequest(options: IStoreFetchOpts): IStoreFetchOpts
+transformRequest(options: ICollectionFetchOptions): ICollectionFetchOptions
 ```
 
 Can be used to modify the request before it's made. It is receiving a [ICollectionFetchOptions](Interfaces#icollectionfetchopts) object, and it should also return an object with the same interface.
