@@ -72,7 +72,7 @@ Depending on your `baseFetch` implementation, you might not need the `baseUrl`, 
 transformRequest(options: IStoreFetchOpts): IStoreFetchOpts
 ```
 
-Can be used to modify the request before it's made. It is receiving a [IStoreFetchOpts](Interfaces#istorefetchopts) object, and it should also return an object with the same interface.
+Can be used to modify the request before it's made. It is receiving a [ICollectionFetchOptions](Interfaces#icollectionfetchopts) object, and it should also return an object with the same interface.
 
 Note: It is recommended not to modify the existing object but instead create a copy.
 
