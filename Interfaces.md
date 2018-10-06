@@ -18,3 +18,31 @@ Interface for the [`withActions`](withActions) mixin.
 
 # IMetaMixin
 Interface for the [`withMeta`](withMeta) mixin.
+
+# ICollectionFetchOptions
+Options received by the `transformRequest` method
+```typescript
+interface ICollectionFetchOpts {
+  url: string;
+  options?: IRequestOptions&{headers?: IHeaders};
+  data?: object;
+  method: string;
+  collection?: IJsonapiCollection;
+  skipCache?: boolean;
+  views?: Array<View>;
+}
+```
+
+# IRawResponse
+Options received by the `transformResponse` method:
+```typescript
+interface IRawResponse {
+  data?: IResponse;
+  error?: Error;
+  headers?: IResponseHeaders;
+  requestHeaders?: IHeaders;
+  status?: number;
+  jsonapi?: IJsonApiObject;
+  collection?: Collection;
+}
+```
