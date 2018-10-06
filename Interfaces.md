@@ -20,7 +20,7 @@ Interface for the [`withActions`](withActions) mixin.
 Interface for the [`withMeta`](withMeta) mixin.
 
 # ICollectionFetchOptions
-Options received by the `transformRequest` method
+Options received by the [`transformRequest`](JSONAPI-Config#transformrequest) method
 ```typescript
 interface ICollectionFetchOpts {
   url: string;
@@ -34,7 +34,7 @@ interface ICollectionFetchOpts {
 ```
 
 # IRawResponse
-Options received by the `transformResponse` method:
+Options received by the [`transformResponse`](JSONAPI-Config#transformresponse) method:
 ```typescript
 interface IRawResponse {
   data?: IResponse;
