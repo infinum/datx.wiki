@@ -9,6 +9,7 @@
 * [Mixins](Mixins)
   * [withMeta](withMeta)
   * [withActions](withActions)
+  * [withPatches](withPatches)
   * [JSON API](Mixin-JSONAPI)
   * [Building your own](Building-your-own-mixin)
 * API reference
