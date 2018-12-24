@@ -36,6 +36,7 @@
 * Examples
   * [Handling user auth](Handling-auth) with JSON API
   * [Handling different casing on API](Handling-casing)
+  * [Persisting data locally](Persisting-data-locally)
 * Migration guide
   * [CompatCollection](CompatCollection)
   * [CompatModel](CompatModel)
