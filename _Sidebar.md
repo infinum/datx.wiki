@@ -33,6 +33,9 @@
   * [Config](JSONAPI-Config)
   * [Utils](JSONAPI-Utils)
   * [TypeScript Interfaces](JSONAPI-Interfaces)
+* Examples
+  * [Handling user auth](Handling-auth) with JSON API
+  * [Handling different casing on API](Handling-casing)
 * Migration guide
   * [CompatCollection](CompatCollection)
   * [CompatModel](CompatModel)
