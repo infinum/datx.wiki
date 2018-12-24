@@ -35,7 +35,7 @@
   * [TypeScript Interfaces](JSONAPI-Interfaces)
 * Examples
   * [Handling user auth](Handling-auth) with JSON API
-  * [Handling different casing on API](Handling-casing)
+  * [Handling different casing on API](Handling-casing) with JSON API
   * [Persisting data locally](Persisting-data-locally)
 * Migration guide
   * [CompatCollection](CompatCollection)
