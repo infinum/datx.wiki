@@ -58,7 +58,9 @@ The `findAll` method will return all models of the given type. If the type is no
 getAllModels<T>(): Array<T>
 ```
 
-This method returns a list of all models in the collection. The order is not guaranteed, but will most likely be the order in which tthe models were added to the collection.
+This method returns a list of all models in the collection. The order is not guaranteed, but will most likely be the order in which the models were added to the collection.
+
+**Note:** This method will probably be deprecated in the future in favor of the `findAll` method.
 
 # filter
 ```typescript
