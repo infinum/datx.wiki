@@ -41,10 +41,10 @@ The `find` method will return the exact model (if the `id` parameter is provided
 
 # findAll
 ```typescript
-findAll<T>(type: IType | typeof Model): Array<T>
+findAll<T>(type?: IType | typeof Model): Array<T>
 ```
 
-The `findAll` method will return all models of the given type.
+The `findAll` method will return all models of the given type. If the type is not provided, the method will return a list of all models.
 
 # remove
 ```typescript
@@ -57,10 +57,11 @@ If the first argument is a model type (string, number, or class), it will remove
 
 # removeAll
 ```typescript
-removeAll<T>(type: IType | typeof Model): void
+removeAll<T>(type?: IType | typeof Model): void
 ```
 
-The `removeAll` method will remode all models of the given type from the collection, and it will return the list of removed model instances.
+The `removeAll` method will remove all models of the given type from the collection, and it will return the list of removed model instances.
+If `removeAll` is called without arguments, it will remove all models and behave in the same way as the `reset` method bellow.
 
 # reset
 ```typescript
