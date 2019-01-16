@@ -32,6 +32,13 @@ add<T>(model: object, type?: IType | typeof Model): T
 
 The `add` method can receive an model instance (or an array of instances) or a plain JS object (or an array of them) and the model type. More details in the "[Using the collection](Using-the-collection#adding-models)" guide.
 
+# hasItem
+```typescript
+hasItem(model: PureModel): boolean
+```
+
+Method used to check if a model is in the collection.
+
 # find
 ```typescript
 find<T>(type: IType, id?: string | number | typeof Model): T
@@ -44,7 +51,26 @@ The `find` method will return the exact model (if the `id` parameter is provided
 findAll<T>(type?: IType | typeof Model): Array<T>
 ```
 
-The `findAll` method will return all models of the given type. If the type is not provided, the method will return a list of all models.
+The `findAll` method will return all models of the given type. If the type is not provided, the method will return a list of all models, just like the `getAllModels` method bellow.
+
+# getAllModels
+```typescript
+getAllModels<T>(): Array<T>
+``
+
+This method returns a list of all models in the collection. The order is not guaranteed, but will most likely be the order in which tthe models were added to the collection.
+
+# filter
+```typescript
+filter(test: TFilterFn): Array<PureModel>
+```
+
+A method used to filter through the models, similar to the [Array filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter). Keep in mind that this will go trough all model types and you should check the model type also.
+
+Alternatively, you can use a combination of `findAll` and the native `filter` method instead:
+```typescript
+data.findAll(User).filter((user) => user.age >= 18);
+```
 
 # remove
 ```typescript
