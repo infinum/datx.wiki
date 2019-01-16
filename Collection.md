@@ -48,10 +48,12 @@ The `findAll` method will return all models of the given type.
 
 # remove
 ```typescript
-remove<T>(type: IType | typeof Model, id?: string | number): void
+remove<T>(type: IType | typeof Model, id?: string | number): void;
+remove<T>(model: PureModel): void;
 ```
 
-The `remove` method will remove the exact model (if the `id` parameter is provided), or the first model that was found (if the `id` parameter is not provided) from the store.
+If a model is provided as a single argument, the `remove` method will be removed from the collection.
+If the first argument is a model type (string, number, or class), it will remove the exact model (if `id` is defined as a second argument) or the first model on the list.
 
 # removeAll
 ```typescript
