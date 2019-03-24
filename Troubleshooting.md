@@ -21,3 +21,6 @@ The easiest way is to add a generic polyfill:
 # I'm getting a maximum call stack error
 
 This can happen if you have an existing model instance, but want to update it with new relationships. Make sure you declare all relationships in the model class or use the `addReference` method to add new dynamic references. This issue should be fixed once [#108](https://github.com/infinum/datx/pull/108) is done.
+
+# Having other issues?
+Feel free to [open an issue](https://github.com/infinum/datx/issues/new).
