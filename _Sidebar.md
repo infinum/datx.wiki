@@ -6,6 +6,7 @@
   * [Configuring the collection](Configuring-the-collection)
   * [Using the collection](Using-the-collection)
   * [Persisting data locally](Persisting-data-locally)
+* [Troubleshooting](Troubleshooting)
 * [Mixins](Mixins)
   * [withMeta](withMeta)
   * [withActions](withActions)
