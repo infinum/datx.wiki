@@ -32,22 +32,14 @@ console.log(collection.findAll('person')); // An array of models
 ## Finding an exact model
 
 ```javascript
-console.log(collection.find('person', 1));
+console.log(collection.findOne('person', 1));
 ```
-
-## Finding a first model of a certain type
-
-```javascript
-console.log(collection.find('person'));
-```
-
-**Note:** If there are multiple models, it will most likely return the one that was added first, but the order is not guaranteed.
 
 # Removing models
 
 ```javascript
 // Removing an exact model
-collection.remove('person', 1);
+collection.removeOne('person', 1);
 
 // Remove all models of a certain type
 collection.removeAll('person');
