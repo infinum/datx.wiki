@@ -39,12 +39,19 @@ hasItem(model: PureModel): boolean
 
 Method used to check if a model is in the collection.
 
-# find
+# findOne
 ```typescript
-find<T>(type: IType, id?: string | number | typeof Model): T
+findOne<T>(type: IType, id: string | number | typeof Model): T
 ```
 
-The `find` method will return the exact model (if the `id` parameter is provided), or the first model that was found (if the `id` parameter is not provided). If no models match, the value `null` will be returned.
+The `find` method will return the exact model. If no models match, the value `null` will be returned.
+
+# find
+```typescript
+find<T>(type: (T) => boolean): T
+```
+
+The `find` method with the find function behaves like the find method on an array - it will iterate trough all models in the store and call your function for every one of them. It will stop when your function returns a truthy value.
 
 # findAll
 ```typescript
@@ -74,7 +81,16 @@ Alternatively, you can use a combination of `findAll` and the native `filter` me
 data.findAll(User).filter((user) => user.age >= 18);
 ```
 
-# remove
+# removeOne
+```typescript
+removeOne<T>(type: IType | typeof Model, id: string | number): void;
+removeOne<T>(model: PureModel): void;
+```
+
+If a model is provided as a single argument, the `remove` method will be removed from the collection.
+If the first argument is a model type (string, number, or class), it will remove the exact model.
+
+# remove - Deprecated!
 ```typescript
 remove<T>(type: IType | typeof Model, id?: string | number): void;
 remove<T>(model: PureModel): void;
