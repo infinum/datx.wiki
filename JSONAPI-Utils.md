@@ -87,6 +87,14 @@ saveRelationship<T extends IJsonapiModel>(
 
 Save the model relationship on the server.
 
+## getModelEndpointUrl
+
+```typescript
+getModelEndpointUrl(model: IJsonapiModel, options?: IRequestOptions): string;
+```
+
+Get the URL that's used for API operations for that model.
+
 
 # Cache utils
 
