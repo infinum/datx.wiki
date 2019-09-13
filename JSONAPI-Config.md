@@ -39,6 +39,15 @@ config.defaultFetchOptions = {
 // Ready for some API calls
 ```
 
+# encodeQueryString
+URL query string isn't encoded by default, so you have to manually encode query params which may contain URL-unsafe characters (for example, user input), to ensure the URL is valid. This option enables encoding of all params handled by the lib.
+
+```javascript
+import {config} from 'datx-jsonapi';
+
+config.encodeQueryString = true;
+```
+
 # paramArrayType
 
 Some JSON API param formats are not strictly specified (like [filter](http://jsonapi.org/recommendations/#filtering)), while others might not always be implemented according to the spec. To work around this, the lib exposes the `paramArrayType` property in the config. It can be one of the four values exposed in the `ParamArrayType` enum:
