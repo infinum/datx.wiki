@@ -1,3 +1,5 @@
+## 🚨🚨🚨 This docs wiki is deprecated. Please use [the new docs page](https://datx.dev/) instead 🚨🚨🚨
+
 # datx
 
 DatX is an opinionated data store for use with the [MobX](https://mobx.js.org/) state management library. It features support for simple observable property definition, references to other models and first-class TypeScript support.
