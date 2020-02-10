@@ -1,3 +1,5 @@
+## 🚨🚨🚨 This docs wiki is deprecated. Please use [the new docs page](https://datx.dev/) instead 🚨🚨🚨
+
 * [Home](Home)
 * Getting started
   * [Installation](Installation)
