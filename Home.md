@@ -1,4 +1,4 @@
-## 🚨🚨🚨 This docs wiki is deprecated. Please use [the new docs page](https://datx.dev/) instead 🚨🚨🚨
+## 🚨🚨🚨 This docs wiki is deprecated. Please use [the new docs](https://datx.dev/) instead 🚨🚨🚨
 
 # datx
 
